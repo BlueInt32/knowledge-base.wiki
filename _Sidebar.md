@@ -17,5 +17,4 @@ FRONT-END
 [[SQL SERVER]]
 
 
-Méthodologies
-- [[Général]]
+[[Méthodologie]]

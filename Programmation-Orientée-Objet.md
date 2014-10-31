@@ -30,6 +30,8 @@ Observer : gestion d'abonnement aux evenement d'un objet
 Adapter : permet d'adapter un objet à une interface afin d'encapsuler un comportement a priori incompatible
 Décorateur : ajouter des fonctionalités à un objet sans modifier cet objet.
 
+#### Concernant le singleton, quel est le piège dans un environnement web (ou multithread) ?
+
 ####Qu’est-ce que le transtypage ?
 C'est le fait de convertir un type dans un autre type compatible. Le transtypage peut etre implicite quand la conversion est validée comme ne pouvant pas impliquer de perte de données, par exemple de int vers float.
 La conversion doit être explicite (cast) quand il y a potentiellement une perte de données.

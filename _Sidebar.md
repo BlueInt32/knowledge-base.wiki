@@ -15,9 +15,8 @@ FRONT-END
 - [[ANGULARJS]]
 - [[HTML / CSS]]
 
-SQL SERVER
-- [[Requetes/Concepts Généraux]]
-- [[T-SQL]]
+[[SQL SERVER]]
+
 
 Méthodologies
 - [[Général]]

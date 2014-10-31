@@ -1,1 +1,3 @@
 #### Très succintement, pouvez-vous différencier le déroulement d'une requete serveur en ASP.NET webform et en ASP.NET MVC ?
+
+####Quelle est la différence entre web.config et global.asax ?

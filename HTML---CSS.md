@@ -1,2 +1,1 @@
 ####Comment te sens-tu sur HTML/CSS ?
-J'ai voulu pendant un temps être designer, j'en suis revenu mais aujourd'hui j'estime qu'un développeur de sites web asp.net ne peut plus faire l'impasse sur les langages déclaratifs front. Les codes métiers ont tendance à se déporter coté client, et comme j'ai mis le pieds dans le framework angular JS, avec LESS comme préprocesseur ce monde ne me fait pas peur.

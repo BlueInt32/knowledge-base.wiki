@@ -33,3 +33,5 @@ Décorateur : ajouter des fonctionalités à un objet sans modifier cet objet.
 ####Qu’est-ce que le transtypage ?
 C'est le fait de convertir un type dans un autre type compatible. Le transtypage peut etre implicite quand la conversion est validée comme ne pouvant pas impliquer de perte de données, par exemple de int vers float.
 La conversion doit être explicite (cast) quand il y a potentiellement une perte de données.
+
+####Quelle est la différence entre overloading et overriding ?

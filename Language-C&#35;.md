@@ -21,3 +21,6 @@ http://msdn.microsoft.com/en-us/library/hh191443.aspx
 
 #### Quels sont les différents niveaux d'encapsulsation en .NET ? A quoi servent-ils ?
 public private protected internal, que fait "protected internal" ?
+
+####Si une classe mère est développée dans une assembly non modifiable et que je veux redéfinir une méthode dans une classe fille, comment faire ? 
+Utiliser le mot clef new pour redéfinir (et masquer) la méthode de la classe mère, meme si celle-ci n'a pas été marquée comme virtual.

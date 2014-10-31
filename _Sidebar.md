@@ -16,7 +16,7 @@ FRONT-END
 - [[HTML / CSS]]
 
 SQL SERVER
-- [[Général]]
+- [[Requetes/Concepts Généraux]]
 - [[T-SQL]]
 
 Méthodologies

@@ -1,7 +1,6 @@
 [[Programmation orientée objet]]
 
-C&#35; / .NET
-- [[Questions générales]]
+[[C&#35; / .NET]]
 - [[Language C&#35;]]
 - [[LINQ]]
 

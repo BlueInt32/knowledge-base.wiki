@@ -6,7 +6,6 @@ using peut également être utilisée dans un bloc de code pour assurer la bonne
 Is sert à tester le type d'une variable, assurant que le cast ne remontera pas d'exception.
 As permet de caster une variable vers un type sans remontée d'exception en cas d'erreur. La variable sera null dans ce cas.
 
-
 ####Qu’est-ce qu'une classe générique ?
 Les classes génériques sont des templates de classes agissant sur un ou plusieurs types non définis, évitant au développeur d'avoir à dupliquer certaines fonctionnalités similaires, n'ayant comme variation qu'un ou plusieurs types manipulés par la classe générique.
 Une classes générique prend un ou plusieurs paramètres de types qu'elle manipule, pour permettre de différer la spécification de ces types au moment de la déclaration et de l'instanciation. On aura ainsi la possibilité de n'écrire qu'une classe manipulant de manière similaires plusieurs types différents.
@@ -24,3 +23,16 @@ public private protected internal, que fait "protected internal" ?
 
 ####Si une classe mère est développée dans une assembly non modifiable et que je veux redéfinir une méthode dans une classe fille, comment faire ? 
 Utiliser le mot clef new pour redéfinir (et masquer) la méthode de la classe mère, meme si celle-ci n'a pas été marquée comme virtual.
+
+####Qu'est-ce qu'une shallow copy ?
+
+####Quelle est la différence entre les mots clef c# var et object ?
+
+####Qu'est-ce qu'une lambda expression ? Dans quel contexte l'utilise-t-on souvent ?
+
+####Avez-vous déjà utilisé les types anonymes ?
+
+####Avez-vous déjà utilisé le type dynamic ? 
+
+####Savez-vous pourquoi on dit que le xmlserializer n'est pas très optimisé ?
+

@@ -1,5 +1,3 @@
-#### Etes-vous à l'aise en LINQ ?
-
 ####Comment fait-on un left outer join en LINQ ?
 ????
 

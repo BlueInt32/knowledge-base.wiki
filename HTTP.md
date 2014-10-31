@@ -1,4 +1,9 @@
 ####Que signifient les codes HTTP 404, 301, 302, 500, 200 ? 
-404 : ressource introuvable, 301 : redirection temporaire
-500 : erreur serveur,
+
+404 : ressource introuvable
+
+301 : redirection temporaire
+
+500 : erreur serveur
+
 200 : ok

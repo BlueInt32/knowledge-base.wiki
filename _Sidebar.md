@@ -10,6 +10,10 @@ FRONT-END
 - [[JQUERY]]
 - [[ANGULARJS]]
 - [[HTML / CSS]]
+
 SQL SERVER
-- [[General]]
+- [[Général]]
 - [[T-SQL]]
+
+Méthodologies
+- [[Général]]

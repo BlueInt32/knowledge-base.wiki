@@ -1,11 +1,15 @@
-[[Questions]]
-- [[POO (Q)]]
-- [[POO (Q/R)]]
+[[Programmation orientée objet]]
 
-ASP.NET
-- ASP.NET (Q)
-- ASP.NET (Q/R)
+C&#35; / .NET
+- [[Questions générales]]
+- [[Language C&#35;]]
+- [[LINQ]]
 
-SQL Server
-- 
-- 
+FRONT-END
+- [[HTTP]]
+- [[JQUERY]]
+- [[ANGULARJS]]
+- [[HTML / CSS]]
+SQL SERVER
+- [[General]]
+- [[T-SQL]]

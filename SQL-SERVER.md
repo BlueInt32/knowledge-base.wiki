@@ -1,4 +1,9 @@
-####Différences entre inner join et left join, éventuellement donner un exemple
+####Différences entre inner join et outer join, éventuellement donner un exemple
+Le join étant une manière de correler deux jeux de données (deux tables en l'occurence), le inner join correspond à l'intersection des deux ensembles par un identificateur donné (souvent l'id). Le outer join correspond à l'union.
+Si un élément se trouve uniquement dans une table A mais pas dans la B, il ne se trouvera pas dans le inner mais bien dans le outer (et aussi dans un left outer join).
+![Joins diagram](http://journeyman.fr/images/joins.png)
+
+
 ####A quoi sert une procédure stockée ? Dans quel contexte peut-on préférer mettre des fonctionnalités dans la bdd plutot que coté objet ? (infrastructure)
 ####Quelles sont les différences entre truncate table et delete from
 ####quels sont les différents types de tables temporaires ? (tables préfixées avec #, @, ...)

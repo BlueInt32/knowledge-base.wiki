@@ -1,4 +1,5 @@
 ####Comment fait-on un left outer join en LINQ ?
+```c#
     Person magnus = new Person { FirstName = "Magnus", LastName = "Hedlund" };
     Person terry = new Person { FirstName = "Terry", LastName = "Adams" };
     Person charlotte = new Person { FirstName = "Charlotte", LastName = "Weiss" };
@@ -21,5 +22,5 @@
 			person.FirstName, 
 			PetName = (subpet == null ? String.Empty : subpet.Name) 
 		};
-
+```
 #### Connaissez-vous la fonction Aggregate de LINQ ? Pourriez-vous me montrer comment elle fonctionne ("juste la lambda expression") ?

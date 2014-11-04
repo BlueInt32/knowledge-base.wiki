@@ -1,5 +1,5 @@
 ####Comment fait-on un left outer join en LINQ ?
-Person magnus = new Person { FirstName = "Magnus", LastName = "Hedlund" };
+    Person magnus = new Person { FirstName = "Magnus", LastName = "Hedlund" };
     Person terry = new Person { FirstName = "Terry", LastName = "Adams" };
     Person charlotte = new Person { FirstName = "Charlotte", LastName = "Weiss" };
     Person arlene = new Person { FirstName = "Arlene", LastName = "Huff" };

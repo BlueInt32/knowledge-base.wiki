@@ -7,7 +7,7 @@ Les templates sont des composants réutilisables plutot orientés model, c'est �
 
 Les vues partielles sont moins rigides et permettent d'embarquer des morceaux de markup sans forcément qu'un model soit lié. 
 
-Note : on définit les templates dans Views/Shared/DisplayTemplates/<type>.cshtml ou Views/Shared/EditorTemplates/<type>.cshtml. Ensuite, aucune différence de définition dans le fichier cshtml par rapport à une vue partielle.
+Note : on définit les templates dans Views/Shared/DisplayTemplates/Person.cshtml ou Views/Shared/EditorTemplates/Person.cshtml. Ensuite, aucune différence de définition dans le fichier cshtml par rapport à une vue partielle.
 
 #### Comment définit-on les routes en asp.net MVC?
 

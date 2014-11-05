@@ -1,0 +1,1 @@
+#### Quelle est la différence entre window.onload et $(document).ready() ?

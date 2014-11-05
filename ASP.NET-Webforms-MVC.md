@@ -1,4 +1,4 @@
-#### Citer 3 valeurs possibles de SessionState et celui par défaut. Que signifie la valeur par défaut ?
+#### Citer 3 valeurs possibles de SessionState et celle par défaut. Que signifie la valeur par défaut ?
 
 #### Très succintement, pouvez-vous différencier le déroulement d'une requete serveur en ASP.NET webform et en ASP.NET MVC ?
 

@@ -37,3 +37,5 @@ Utiliser le mot clef new pour redéfinir (et masquer) la méthode de la classe m
 ####Savez-vous pourquoi on dit que le xmlserializer n'est pas très optimisé ?
 
 #### Qu'est-ce que le DependencyResolver ?
+
+#### Un élément disposable sera-t-il disposé si une exception est levée dans un bloc using ?

@@ -14,7 +14,7 @@
 
 FRONT-END
 - [[HTTP]]
-- [[JQUERY]]
+- [[JS/JQUERY]]
 - [[ANGULARJS]]
 - [[HTML / CSS]]
 

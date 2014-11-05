@@ -5,7 +5,7 @@
 - [[Language C&#35;]]
 - [[LINQ]]
 
-[[ASP.NET Webforms/MVC]]
+[[ASP.NET]]
 - [[MVC]]
 - [[Webforms]]
 

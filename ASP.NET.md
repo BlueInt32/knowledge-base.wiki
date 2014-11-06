@@ -1,11 +1,11 @@
-#### Citer 3 valeurs possibles de SessionState et celle par défaut. Que signifie la valeur par défaut ?
+##### Citer 3 valeurs possibles de SessionState et celle par défaut. Que signifie la valeur par défaut ?
 
-#### Très succintement, pouvez-vous différencier le déroulement d'une requete serveur en ASP.NET webform et en ASP.NET MVC ?
+##### Très succintement, pouvez-vous différencier le déroulement d'une requete serveur en ASP.NET webform et en ASP.NET MVC ?
 
-####Quelle est la différence entre web.config et global.asax ?
+#####Quelle est la différence entre web.config et global.asax ?
 
-#### Qu'est-ce que l'asp.net scoffolding ?
+##### Qu'est-ce que l'asp.net scoffolding ?
 
-#### Citer 3 packages Nugget
+##### Citer 3 packages Nugget
 
 

@@ -1,8 +1,9 @@
-
 ##### Connaissez-vous la fonction Aggregate de LINQ ? Pourriez-vous me montrer comment elle fonctionne ("juste la lambda expression") ?
 
 ##### Quelle est la différence entre First() et FirstOrDefault() ?
 First lève une exception si la collection est vide, FirstOrDefault() retourne la valeur par défaut ou null pour les types reference.
+
+##### Comment fait-on un ForEach() sur un IEnumerable ?
 
 ##### Quelle est la différence entre IEnumerable et IQueryable ?
 

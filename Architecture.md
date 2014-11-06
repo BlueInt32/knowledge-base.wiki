@@ -1,10 +1,10 @@
-#### Qu'est-ce qu'une architecture N-Tiers ?
-#### Que savez-vous de MVVM ?
-#### Qu'est-ce qu'une architecture orientée service ? (ça a semblé bien d'évoquer le parallèle avec la notion de bonne conception avec utilisations d'interfaces)
-#### Que signifie l'acronyme REST ? Qu'est-ce que REST ?
-#### Pourquoi utiliserait-on plutot une approche REST ou une approche Soap ?
+##### Qu'est-ce qu'une architecture N-Tiers ?
+##### Que savez-vous de MVVM ?
+##### Qu'est-ce qu'une architecture orientée service ? (ça a semblé bien d'évoquer le parallèle avec la notion de bonne conception avec utilisations d'interfaces)
+##### Que signifie l'acronyme REST ? Qu'est-ce que REST ?
+##### Pourquoi utiliserait-on plutot une approche REST ou une approche Soap ?
 
-#### Savez-vous ce qu'est OWIN ? Qu'est-ce que ça définit?
+##### Savez-vous ce qu'est OWIN ? Qu'est-ce que ça définit?
 OWIN (Open Web Interface for .NET) est une spécification garantissant le découplage entre serveur web et applicatif. L'idée est de briser le couplage fort existant dans System.Web entre ASP.NET et IIS. L'implémentation Microsoft de cette spécification s'appelle Katana. Voir article sur [développez.com](http://soat.developpez.com/tutoriels/aspnet/owin/)
 
-#### Qu'est-ce que IOC ? Connaissez-vous au moins 2 frameworks d'ioc en .net ?
+##### Qu'est-ce que IOC ? Connaissez-vous au moins 2 frameworks d'ioc en .net ?

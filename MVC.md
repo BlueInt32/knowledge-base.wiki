@@ -14,6 +14,8 @@ Note : on définit les templates dans Views/Shared/DisplayTemplates/Person.cshtm
 
 ##### Que signifie un _ devant le nom d'un fichier cshtml ?
 
+##### Quelle est la différence entre Html.Partial() et Html.RenderPartial() ?
+
 ***
 
 ##### Qu'est-ce que le type WebViewPage<T> en ASP.NET MVC ?

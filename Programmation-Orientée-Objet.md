@@ -1,5 +1,5 @@
 #####Quels sont les 3 fondamentaux de la Poo ?
-<div style="display:none;">
+<div class='hide'>
 *Encapsulation* :les objets sont définis dans des entités bien définies, dont l'accès à certaines fonctionnalités sont restreintes afin d'en garantir l'intégrité.</div>
 
 *Polymorphisme* : possibilité de définir une forme de nomenclature commune pour utiliser les fonctionnalités différentes. Le polymorphisme est mis en oeuvre à différents niveaux : surchage de fonction, génériques afin de rendre le typage paramétrique, déclaration d'un type parent ou abstrait pour l'utilisation d'un ou plusieurs de ses sous-types

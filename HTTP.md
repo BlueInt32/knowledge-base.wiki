@@ -1,4 +1,4 @@
-####Que signifient les codes HTTP 404, 301, 302, 500, 200 ? 
+#####Que signifient les codes HTTP 404, 301, 302, 500, 200 ? 
 
 404 : ressource introuvable
 
@@ -8,4 +8,4 @@
 
 200 : ok
 
-#### Que signifie AJAX ?
+##### Que signifie AJAX ?

@@ -8,6 +8,7 @@
 
 [[ASP.NET]]
 - [[MVC]]
+- [[Razor]]
 - [[Web API]]
 - [[Webforms]]
 

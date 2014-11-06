@@ -7,3 +7,5 @@
 500 : erreur serveur
 
 200 : ok
+
+#### Que signifie AJAX ?

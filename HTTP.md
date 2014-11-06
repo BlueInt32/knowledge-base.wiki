@@ -9,3 +9,5 @@
 200 : ok
 
 ##### Que signifie AJAX ?
+
+##### Que fait le header Cache-Control : no-cache ?

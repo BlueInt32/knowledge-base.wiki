@@ -27,10 +27,15 @@ La différence se trouve dans la manière dont ils sont gérés par le CLR lors 
 
 #####Citer 5 design pattern ? les expliquer
 > MVC : http://weblogs.asp.net/stephenwalther/the-evolution-of-mvc
+
 > Singleton : une seule instance
+
 > Factory : construction d'objet
+
 > Observer : gestion d'abonnement aux evenement d'un objet
+
 > Adapter : permet d'adapter un objet à une interface afin d'encapsuler un comportement a priori incompatible
+
 > Décorateur : ajouter des fonctionalités à un objet sans modifier cet objet.
 
 ##### Concernant le singleton, quel est le piège dans un environnement web (ou multithread) ?

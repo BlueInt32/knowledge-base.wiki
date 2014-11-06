@@ -23,17 +23,12 @@ La classe représente le prototype de création d'un objet : comment il sera con
 
 
 #####Citer 5 design pattern ? les expliquer
-MVC : http://weblogs.asp.net/stephenwalther/the-evolution-of-mvc
-
-Singleton : une seule instance
-
-Factory : construction d'objet
-
-Observer : gestion d'abonnement aux evenement d'un objet
-
-Adapter : permet d'adapter un objet à une interface afin d'encapsuler un comportement a priori incompatible
-
-Décorateur : ajouter des fonctionalités à un objet sans modifier cet objet.
+- MVC : http://weblogs.asp.net/stephenwalther/the-evolution-of-mvc
+- Singleton : une seule instance
+- Factory : construction d'objet
+- Observer : gestion d'abonnement aux evenement d'un objet
+- Adapter : permet d'adapter un objet à une interface afin d'encapsuler un comportement a priori incompatible
+- Décorateur : ajouter des fonctionalités à un objet sans modifier cet objet.
 
 ##### Concernant le singleton, quel est le piège dans un environnement web (ou multithread) ?
 

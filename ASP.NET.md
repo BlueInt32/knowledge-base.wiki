@@ -4,7 +4,7 @@
 
 ####Quelle est la différence entre web.config et global.asax ?
 
-#### QU'est-ce que l'asp.net scoffolding ?
+#### Qu'est-ce que l'asp.net scoffolding ?
 
 #### Citer 3 packages Nugget
 

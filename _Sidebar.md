@@ -14,15 +14,19 @@
 - [[Web API]]
 - [[Webforms]]
 
+[[IIS]]
+
 FRONT-END
 - [[HTTP]]
 - [[JS/JQUERY]]
 - [[ANGULARJS]]
 - [[HTML / CSS]]
 
+
 [[Entity Framework]]
 
 [[SQL SERVER]]
+
 
 
 [[Méthodologie]]

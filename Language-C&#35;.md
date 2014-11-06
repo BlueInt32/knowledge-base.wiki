@@ -10,6 +10,9 @@ As permet de caster une variable vers un type sans remontée d'exception en cas 
 Les classes génériques sont des templates de classes agissant sur un ou plusieurs types non définis, évitant au développeur d'avoir à dupliquer certaines fonctionnalités similaires, n'ayant comme variation qu'un ou plusieurs types manipulés par la classe générique.
 Une classes générique prend un ou plusieurs paramètres de types qu'elle manipule, pour permettre de différer la spécification de ces types au moment de la déclaration et de l'instanciation. On aura ainsi la possibilité de n'écrire qu'une classe manipulant de manière similaires plusieurs types différents.
 
+##### Que signifie le mot default dans du code générique ?
+
+
 ####Qu’est-ce qu’un delegate ? A quoi ça peut servir ? Et une lambda expression ?
 C'est un pointeur de fonction. Il peut être typiquement utilisé en tant que handler d'evenement, ou dans le cadre d'utilisation de requetes LINQ pour effectuer facilement des actions sur des collections. Depuis la version 3 de .net on peut utiliser les expressions lambda qui encapsulent les delegates dans une syntaxe particulière. 
 Le delegate est une notion qu'on rencontre beaucoup en javascript.
@@ -40,4 +43,3 @@ Utiliser le mot clef new pour redéfinir (et masquer) la méthode de la classe m
 
 #### Un élément disposable sera-t-il disposé si une exception est levée dans un bloc using ?
 
-#### Que signifie le mot default dans du code générique ?

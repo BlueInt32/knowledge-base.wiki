@@ -8,14 +8,18 @@
 
 [[ASP.NET]]
 - [[MVC]]
+- [[Web API]]
 - [[Webforms]]
 
 FRONT-END
 - [[HTTP]]
-- [[JQUERY]]
+- [[JS/JQUERY]]
 - [[ANGULARJS]]
 - [[HTML / CSS]]
 
+[[Entity Framework]]
+
 [[SQL SERVER]]
+
 
 [[Méthodologie]]

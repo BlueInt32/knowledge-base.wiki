@@ -39,3 +39,5 @@ Utiliser le mot clef new pour redéfinir (et masquer) la méthode de la classe m
 #### Qu'est-ce que le DependencyResolver ?
 
 #### Un élément disposable sera-t-il disposé si une exception est levée dans un bloc using ?
+
+#### Que signifie le mot default dans du code générique ?

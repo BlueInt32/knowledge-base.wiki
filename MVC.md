@@ -11,6 +11,7 @@ Note : on définit les templates dans Views/Shared/DisplayTemplates/Person.cshtm
 
 #### Comment définit-on les routes en asp.net MVC?
 
+#### Que signifie un _ devant le nom d'un fichier cshtml ?
 
 ***
 

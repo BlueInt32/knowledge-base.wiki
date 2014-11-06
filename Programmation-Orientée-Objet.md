@@ -11,6 +11,8 @@ Abstraction : possibilité de définir des contrats de comportement, abstraits d
 le mot clef abstract permet de définir une fonction comme devant être implémentée dans une classe fille. Une classe contenant une méthode abstraite doit être marquée comme abstraite. Hériter d'une classe abstraite, c'est donc devoir remplir le contrat de l'implémentation de ses méthodes ou propriétés. Une classe abstraite ne peut pas être instanciée.
 Le mot clef virtuel signale au compilateur qu'une méthode peut être redéfinie dans une classe fille. Virtuel permet donc la notion d'implémentation par défaut, ouvrant la possibilité de donner un comportement plus spécifique aux classes filles.
 
+##### Une méthode static peut-elle être virtual ? Pourquoi ?
+
 #####A quoi sert une interface ?
 L'interface permet de définir un contrat de fonctionnalités pour les classes qui l'implémentent. On utilise les interfaces pour encapsuler les modules et les rendre interchangeables, un module interagissant avec un autre n'ayant comme référence que l'interface n'a pas besoin de savoir les détails d'implémentations ce qui est sain pour la maintenance et la souplesse des programmes.
 

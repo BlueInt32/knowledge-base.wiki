@@ -8,7 +8,6 @@
 
 ##### Qu'est-ce que l'asp.net scoffolding ?
 
-##### Citer 3 packages Nugget
 
 
 

@@ -35,3 +35,5 @@ Il faut requeter la table sys.indexes avec object_id= object_id('nomtable')
 ##### Comment écrit-on un curseur ?
 
 ##### Comment écrit-on un trigger ?
+
+##### Peut-on faire un delete dans une Function ?

@@ -8,3 +8,5 @@
 OWIN (Open Web Interface for .NET) est une spécification garantissant le découplage entre serveur web et applicatif. L'idée est de briser le couplage fort existant dans System.Web entre ASP.NET et IIS. L'implémentation Microsoft de cette spécification s'appelle Katana. Voir article sur [développez.com](http://soat.developpez.com/tutoriels/aspnet/owin/)
 
 ##### Qu'est-ce que IOC ? Connaissez-vous au moins 2 frameworks d'ioc en .net ?
+
+##### Qu'est-ce qu'un SSO ?

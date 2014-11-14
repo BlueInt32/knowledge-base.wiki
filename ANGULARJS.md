@@ -9,4 +9,5 @@
 
 ------------------
 AngularJS Style Guide (John Papa)
+
 https://github.com/johnpapa/angularjs-styleguide#named-vs-anonymous-functions

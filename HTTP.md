@@ -9,6 +9,7 @@
 200 : ok
 
 ##### Que signifie AJAX ?
+*A*synchronous *JA*vascript *X*ML
 
 ##### Que fait le header Cache-Control : no-cache ?
 

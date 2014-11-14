@@ -46,4 +46,4 @@ Utiliser le mot clef new pour redéfinir (et masquer) la méthode de la classe m
 
 ##### Un élément disposable sera-t-il disposé si une exception est levée dans un bloc using ?
 
-##### Que sont les types immutables ? (check)[http://tipsandtricks.runicsoft.com/CSharp/Immutables.html]
+##### Que sont les types immutables ? (http://tipsandtricks.runicsoft.com/CSharp/Immutables.html)

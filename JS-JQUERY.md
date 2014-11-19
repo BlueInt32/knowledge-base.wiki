@@ -4,3 +4,17 @@ Au contraire, jquery utilise des mécanismes specifiques aux navigateurs afin de
 
 
 ##### Combien y a-t-il d'éléments window dans une page contenant 2 iframes ?
+
+##### Qu'est-ce que la propriété "prototype" en javascript ?
+La propriété prototype est très bien nommée car elle permet de modifier la définition d'un objet à la volée
+    //Define a functional object to hold persons in JavaScript
+    var Person = function(name) {
+    	this.name = name;
+    };
+    
+    //Add dynamically to the already defined object a new getter
+    Person.prototype.getName = function() {
+    	return this.name;
+    };
+
+##### Comment prototype peut-il être utilisé pour simuler l'héritage ?

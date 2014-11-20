@@ -37,3 +37,7 @@ Il faut requeter la table sys.indexes avec object_id= object_id('nomtable')
 ##### Comment écrit-on un trigger ?
 
 ##### Peut-on faire un delete dans une Function ?
+
+##### Comment connaitre rapidement le nombre de lignes d'une table ?
+Utiliser une procédure systeme : 
+EXEC sp_spaceused N'Purchasing.Vendor';

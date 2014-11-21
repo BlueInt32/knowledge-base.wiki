@@ -21,8 +21,8 @@ C'est un pointeur de fonction. Il peut être typiquement utilisé en tant que ha
 Le delegate est une notion qu'on rencontre beaucoup en javascript.
 
 #####Comment fonctionnent Async, await, Task ?
-http://msdn.microsoft.com/en-us/magazine/jj991977.aspx
-http://msdn.microsoft.com/en-us/library/hh191443.aspx
+[Introduction to Async/Await on ASP.NET](http://msdn.microsoft.com/en-us/magazine/jj991977.aspx)
+[Introduction to Async/Await on ASP.NET](http://msdn.microsoft.com/en-us/library/hh191443.aspx)
 
 ##### Quels sont les différents niveaux d'encapsulsation en .NET ? A quoi servent-ils ?
 public private protected internal, que fait "protected internal" ?

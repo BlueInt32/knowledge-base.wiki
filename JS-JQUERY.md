@@ -66,3 +66,11 @@ Lorsqu'on essaye d'accéder à une propriété ou méthode d'un objet, le runtim
     //Let's try:       
     myCustomer.setAmountDue(2000);
     alert(myCustomer.getAmountDue());
+
+##### Connaissez-vous une méthode élégante pour tester si le navigateur supporte le localstorage ?
+``` Javascript
+if(typeof sessionStorage!='undefined')
+{
+   console.log("sessionStorage Ok !");
+}
+```

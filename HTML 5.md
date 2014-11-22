@@ -48,6 +48,8 @@ Il est possible de stocker des données dans :
 
 Pour des raisons de sécurité d'accès à ces données qui ne sont pas cryptées, les navigateurs tendent à n'accepter d'accéder aux storages que via le domaine qui les a settés.
 
+Stockage : le storage est limité à 5Mo par domaine sauf IE qui permet 10Mo.
+
 [Excellent article sur le storage alsacreations](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
 
 ##### What are the new Form Elements introduced in HTML 5?

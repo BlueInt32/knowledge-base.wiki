@@ -20,7 +20,8 @@ FRONT-END
 - [[HTTP]]
 - [[JS/JQUERY]]
 - [[ANGULARJS]]
-- [[HTML / CSS]]
+- [[HTML 5]]
+- [[CSS]]
 
 
 [[Entity Framework]]

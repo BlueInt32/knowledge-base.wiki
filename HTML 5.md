@@ -32,7 +32,10 @@ track, utilisé dans le cadre de la balise video pour spécifier des fichiers li
 
 ##### Quel est l'usage de canvas en HTML 5 ?
 canvas est une balise définissant une zone dans laquelle on peut dessiner. On ne spécifie pas de markup dedans car le dessin se fait en javascript.
-Voir ce site pour apprendre [Canvas](http://www.html5canvastutorials.com/)
+
+Voir aussi
+[Toutes les formes en canvas](http://www.html5canvastutorials.com/)
+[Canvas Tutorial (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
 
 ##### Quels sont les différents types de stockage en HTML5 ?
 

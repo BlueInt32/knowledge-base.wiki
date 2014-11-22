@@ -1,8 +1,8 @@
 #####Comment te sens-tu sur HTML/CSS ?
 
-
-
 ##### Que sont les nouveaux DocType et Charset en HTML 5 ?
+Le doctype est la première ligne d'un fichier HTML qui est censé fournir la version spécifique d'HTML utilisée dans le fichier. En Html 5, le doctype est <!doctype html>
+Le charset est l'encodage standard des fichiers HTML 5, UTF-8. On le met en meta : <meta charset='UTF-8' />
 
 ##### Comment peut-on embarquer de l'audio en HTML 5 ?
 

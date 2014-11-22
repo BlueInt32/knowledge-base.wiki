@@ -7,7 +7,7 @@ Au contraire, jquery utilise des mécanismes specifiques aux navigateurs afin de
 
 ##### Qu'est-ce que la propriété "prototype" en javascript ?
 La propriété prototype, accessible sur tous les objets javascript permet de modifier la définition de cet objet dynamiquement. 
-
+```Javascript
     //Define a functional object to hold persons in JavaScript
     var Person = function(name) {
     	this.name = name;
@@ -31,11 +31,11 @@ La propriété prototype, accessible sur tous les objets javascript permet de mo
     
     //Call the new method on john
     john.sayMyName();
-
+```
 Lorsqu'on essaye d'accéder à une propriété ou méthode d'un objet, le runtime tente de trouver celle-ci d'abord sur l'objet courant, puis dans l'objet prototype, puis son parent, etc. Modifier le prototype permet donc de modifier dynamiquement le comportement d'un objet défini comme référence pour ses instanciations (avec new).
 
 ##### Comment prototype peut-il être utilisé pour simuler l'héritage ?
-
+```Javascript
     //Create a new object of type Customer by defining its constructor. It's not 
     //related to Person for now.
     var Customer = function(name) {
@@ -66,7 +66,7 @@ Lorsqu'on essaye d'accéder à une propriété ou méthode d'un objet, le runtim
     //Let's try:       
     myCustomer.setAmountDue(2000);
     alert(myCustomer.getAmountDue());
-
+```
 ##### Connaissez-vous une méthode élégante pour tester si le navigateur supporte le localstorage ?
 ``` Javascript
 if(typeof sessionStorage!='undefined')

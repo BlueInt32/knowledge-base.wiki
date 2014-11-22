@@ -41,9 +41,11 @@ Voir aussi
 
 
 ##### Quels sont les différents types de stockage en HTML5 ?
-Il est possible de stocker des données dans un cookie (ancienne méthode) qui est envoyé et retourné à chaque requête (ce qui n'est pas optimal, et mauvais pour des données sensibles).
-Dans le localstorage, qui est persisté dans le navigateur même s'il est fermé.
-Dans le sessionstorage qui est persisité dans le cadre de la session de navigation, c'est à dire l'onglet. Les données ne sont pas conservées si l'onglet est fermé.
+Il est possible de stocker des données dans :
++ un cookie (ancienne méthode) qui est envoyé et retourné à chaque requête (ce qui n'est pas optimal, et mauvais pour des données sensibles).
++ le localstorage, qui est persisté dans le navigateur même s'il est fermé.
++ le sessionstorage qui est persisité dans le cadre de la session de navigation, c'est à dire l'onglet. Les données ne sont pas conservées si l'onglet est fermé.
+
 Pour des raisons de sécurité d'accès à ces données qui ne sont pas cryptées, les navigateurs tendent à n'accepter d'accéder aux storages que via le domaine qui les a settés.
 
 

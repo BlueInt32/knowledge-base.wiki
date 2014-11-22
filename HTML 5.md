@@ -6,7 +6,7 @@ Le charset est l'encodage standard des fichiers HTML 5, UTF-8. On le met en meta
 
 ##### Comment peut-on embarquer de l'audio en HTML 5 ?
 On peut embarquer de l'audio en utilisant la balise audio. Le minimum requis est dans la balise suivante : 
-```
+``` HTML
     <audio controls>
         <source src="jamshed.mp3" type="audio/mpeg">
         Your browser does’nt support audio embedding feature.

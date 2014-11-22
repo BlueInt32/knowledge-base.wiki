@@ -31,6 +31,8 @@ source, utilisé dans le cadre de la balise video pour spécifier des videos dif
 track, utilisé dans le cadre de la balise video pour spécifier des fichiers liés par exemple des sous titres.
 
 ##### Quel est l'usage de canvas en HTML 5 ?
+canvas est une balise définissant une zone dans laquelle on peut dessiner. On ne spécifie pas de markup dedans car le dessin se fait en javascript.
+Voir ce site pour apprendre [Canvas](http://www.html5canvastutorials.com/)
 
 ##### Quels sont les différents types de stockage en HTML5 ?
 

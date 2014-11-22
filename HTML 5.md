@@ -5,16 +5,30 @@ Le doctype est la première ligne d'un fichier HTML qui est censé fournir la ve
 Le charset est l'encodage standard des fichiers HTML 5, UTF-8. On le met en meta : <meta charset='UTF-8' />
 
 ##### Comment peut-on embarquer de l'audio en HTML 5 ?
-On peut embarquer de l'audio en utilisant la balise audio. Le minimum requis est dans la balise suivante : 
+On peut embarquer de l'audio en utilisant la balise audio. Les formats supportés sont mp3, wav et ogg. Le minimum requis est dans la balise suivante : 
 ``` HTML
-    <audio controls>
-        <source src="jamshed.mp3" type="audio/mpeg">
+    <audio id="audioplayer" controls>
+        <source src="truc.mp3" type="audio/mpeg">
         Your browser does’nt support audio embedding feature.
     </audio>
 ```
-##### Comment peut-on embarquer de la video en HTML 5 ?
+Si l'attribut controls n'est pas utilisé, le player est invisible. On peut le manipuler en js par exemple en utilisant document.querySelector('#audioplayer').play()
 
-##### Quels sont les nouveaux éléments média autre qu'audio et video en HTML 5 ?
+##### Comment peut-on embarquer de la video en HTML 5 ?
+On peut embarquer de la video à l'aide de la balise standard video. Elle supporte les formats mp4, webm et ogg.
+``` HTML
+<video width="450" height="340" controls>
+  <source src="jamshed.mp4" type="video/mp4">
+   Your browser does’nt support video embedding feature.
+</video>
+```
+
+##### Quels sont les nouveaux éléments média autres qu'audio et video en HTML 5 ?
+embed permet d'insérer des plugins externes, par exemple quicktime
+
+source, utilisé dans le cadre de la balise video pour spécifier des videos différentes pour une balise video
+
+track, utilisé dans le cadre de la balise video pour spécifier des fichiers liés par exemple des sous titres.
 
 ##### Quel est l'usage de canvas en HTML 5 ?
 

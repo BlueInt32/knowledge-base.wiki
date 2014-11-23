@@ -114,3 +114,5 @@ function showPosition(position) {
     "<br>Longitude: " + position.coords.longitude; 
 }
 ```
+
+##### Comment gère-t-on le fait que la géolocalisation n'est plus disponible ?

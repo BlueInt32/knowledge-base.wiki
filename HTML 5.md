@@ -115,4 +115,5 @@ function showPosition(position) {
 }
 ```
 
-##### Comment gère-t-on le fait que la géolocalisation n'est plus disponible ?
+##### Qu'est-ce que l'objet Web Worker ?
+C'est une api JS permettant de lancer une tache de fond en javascript sans bloquer l'interface utilisateur. Ça doit être un thread différent auquel on s'abonne pour récupérer son résultat.

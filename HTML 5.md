@@ -54,6 +54,17 @@ Stockage : le storage est limité à 5Mo par domaine sauf IE qui permet 10Mo.
 
 ##### Quels sont les nouveaux types d'input de formulaires introduits avec HTML 5 ?
 + datalist : fournit des fonctionalités d'auto completion
+```HTML
+<p>Datalist :
+    <input list="theDatalist" name="anniversaire">
+    <datalist id="theDatalist"><option value="Internet Explorer">
+          <option value="Firefox">
+          <option value="Chrome">
+          <option value="Opera">
+          <option value="Safari">
+    </datalist>
+</p>
+```
 + datetime : facilite la saisie d'une date dans des problématiques de timezone.
 + output représente la sortie d'un calcul
 + keygen génère une paire clef-valeur dans un formulaire pour implémenter une authentification sécurisée 

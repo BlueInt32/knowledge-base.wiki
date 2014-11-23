@@ -69,6 +69,7 @@ Stockage : le storage est limité à 5Mo par domaine sauf IE qui permet 10Mo.
 + output représente la sortie d'un calcul
 + keygen génère une paire clef-valeur dans un formulaire pour implémenter une authentification sécurisée 
 + date représente une date : 
+
 ![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6uiqNk4KGegBG40whUWbpueV0KsqL.jpg)
 + month représente la saisie d'un mois
 + week pour une semaine

@@ -76,6 +76,7 @@ Stockage : le storage est limité à 5Mo par domaine sauf IE qui permet 10Mo.
 + number : valeur numérique
 + range : plage de valeur
 + email attend un format standard d'email
+![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6uiqF1WKi0kpXjRtrQAYZxHrv0NKg.jpg)
 + url attend un format standard d'url (uniform resource locator)
 
 ##### What are the deprecated Elements in HTML5 from HTML4?

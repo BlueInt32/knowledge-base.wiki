@@ -52,20 +52,20 @@ Stockage : le storage est limité à 5Mo par domaine sauf IE qui permet 10Mo.
 
 [Excellent article sur le storage alsacreations](http://www.alsacreations.com/article/lire/1402-web-storage-localstorage-sessionstorage.html)
 
-##### Quels sont les nouveaux éléments de formulaires introduits avec HTML 5 ?
+##### Quels sont les nouveaux types d'input de formulaires introduits avec HTML 5 ?
 + datalist : fournit des fonctionalités d'auto completion
 + datetime : facilite la saisie d'une date dans des problématiques de timezone.
 + output représente la sortie d'un calcul
 + keygen génère une paire clef-valeur dans un formulaire pour implémenter une authentification sécurisée 
-+ date is an input field for date and applies validation accordingly.
-+ month for selecting a month and year in a form input field.
-+ week for selecting a week and year in an input field.
-+ time is an input field for selecting time i.e. Hours:Minutes: AM/PM. For example, 10:30 AM.
-+ color is an input field for color.
-+ number that only allows numeric values.
-+ range is an input field for selecting value within a specified range.
-+ email is input field for email with standard email validations.
-+ url is for an URL(Uniform Resource Locator) and validated accordingly.
++ date représente une date
++ month représente la saisie d'un mois
++ week pour une semaine
++ time pour une heure
++ color : couleur
++ number : valeur numérique
++ range : plage de valeur
++ email attend un format standard d'email
++ url attend un format standard d'url (uniform resource locator)
 
 ##### What are the deprecated Elements in HTML5 from HTML4?
 

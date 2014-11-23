@@ -96,4 +96,21 @@ History API
 and many more….
 
 
-##### What is the difference between HTML 5 Application Cache and regular HTML Browser Cache?
+##### Quelle est la différence entre cache navigateur et cache d'application (introduit dans html5) ?
+Le cache navigateur cache les éléments d'une page visitée, alors que le cache d'application stocke les éléments spécifiés dans le manifeste, alors qu'ils n'ont pas forcément été appelés dans une page.
+
+##### Comment récupère-t-on les données de géolocalisation en javascript ?
+```javascript
+var x = document.getElementById("demo");
+function getLocation() {
+    if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(showPosition);
+    } else {
+        x.innerHTML = "Geolocation is not supported by this browser.";
+    }
+}
+function showPosition(position) {
+    x.innerHTML = "Latitude: " + position.coords.latitude + 
+    "<br>Longitude: " + position.coords.longitude; 
+}
+```

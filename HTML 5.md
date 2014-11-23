@@ -81,9 +81,19 @@ Stockage : le storage est limité à 5Mo par domaine sauf IE qui permet 10Mo.
 ![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6uiqF1WKi0kpXjRtrQAYZxHrv0NKg.jpg)
 + url attend un format standard d'url (uniform resource locator)
 
-##### What are the deprecated Elements in HTML5 from HTML4?
-
 
 ##### What are the new APIs provided by HTML 5 standard?
+HTML 5 standard comes with a number of new APIs. Few of it are as follows:
+
+Media API
+Text Track API
+Application Cache API
+User Interaction
+Data Transfer API
+Command API
+Constraint Validation API
+History API
+and many more….
+
 
 ##### What is the difference between HTML 5 Application Cache and regular HTML Browser Cache?

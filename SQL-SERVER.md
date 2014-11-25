@@ -24,6 +24,10 @@ Si la table n'est pas vraiment énorme, l'utilisation de la requete
 Select * into dbo.newTable from dbo.Product peut suffire (il faudra recréer les contraintes et indexes)
 En changeant le Recovery mode à Bulk_logged, on minimise la création de logs et on peut gagner beaucoup de temps sur la requete.
 
+
+##### Qu'est-ce qu'un index ? Un index clusterisé ?
+
+
 ##### Corriger la requête suivante 
 `Delete * from TableA where ename = ‘toto’`
 
@@ -41,3 +45,4 @@ Il faut requeter la table sys.indexes avec object_id= object_id('nomtable')
 ##### Comment connaitre rapidement le nombre de lignes d'une table ?
 Utiliser une procédure systeme : 
 EXEC sp_spaceused N'Purchasing.Vendor';
+

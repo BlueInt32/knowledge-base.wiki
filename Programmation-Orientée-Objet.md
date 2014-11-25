@@ -37,3 +37,5 @@ C'est le fait de convertir un type dans un autre type compatible. Le transtypage
 La conversion doit être explicite (cast) quand il y a potentiellement une perte de données.
 
 #####Quelle est la différence entre overloading et overriding ?
+
+##### Que veut dire l'acronyme SOLID ?

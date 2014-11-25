@@ -21,6 +21,9 @@ La différence se trouve dans la manière dont ils sont gérés par le CLR lors 
 #####Quelle est la différence entre une classe et un objet ?
 La classe représente le prototype de création d'un objet : comment il sera construit, quels seront ses attributs et ses fonctionnalités. L'objet est l'instance d'une classe, il a été créé et sera détruit. On développe des classes qui instancient des objets.
 
+##### Qu'est-ce que l'encpasulation ? Donnez un exemple.
+
+##### Qu'est-ce que le polymorphisme. Donnez un exemple.
 
 #####Citer 5 design pattern ? les expliquer
 - MVC : http://weblogs.asp.net/stephenwalther/the-evolution-of-mvc

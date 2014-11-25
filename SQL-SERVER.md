@@ -46,3 +46,4 @@ Il faut requeter la table sys.indexes avec object_id= object_id('nomtable')
 Utiliser une procédure systeme : 
 EXEC sp_spaceused N'Purchasing.Vendor';
 
+##### Savez-vous ce que signifie l'acronyme A.C.I.D ?

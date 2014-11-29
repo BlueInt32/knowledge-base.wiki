@@ -48,16 +48,16 @@ EXEC sp_spaceused N'Purchasing.Vendor';
 
 ##### Savez-vous ce que signifie l'acronyme A.C.I.D ?
 
-##### Connaissez-vous les 3 premieres formes normales ?
-Les formes normales permettent de garantir qu'un schéma est conforme au modele relationnel. Elles sont structurées en imbrication, c'est à dire que le respect de la i-eme forme normale implique le respect de toutes les j-emes où j < i et j > 0 (je n'ai pas précisé cela à chaque définition).
-+ 1ere forme normale : une table est en 1ere forme normale lorsque toutes les colonnes contiennent des données simples. Par exemple, si une colonne Téléphones d'une table Client stocke les différents téléphones d'un client, cette table n'est pas en 1ere forme normale. 
+##### Connaissez-vous les 3 premières formes normales ?
+Les formes normales permettent de garantir qu'un schéma est conforme au modèle relationnel. Elles sont structurées en imbrication, c'est à dire que le respect de la i-ème forme normale implique le respect de toutes les j-èmes où j < i et j > 0 (je n'ai pas précisé cela à chaque définition).
++ première forme normale : une table est en première forme normale lorsque toutes les colonnes contiennent des données simples. Par exemple, si une colonne Téléphones d'une table Client stocke les différents téléphones d'un client, cette table n'est pas en première forme normale. 
 ![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6urPm0cgr9WsVLBK7xiOb5lGDp2UQ.jpg)
 On normalise en créant une colonne Bureau et une colonne Mobile.
 ![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6urPpdpARWGB2zEUbMeot3Hc6RIEa.jpg)
-+ 2eme forme normale : 
-Une table est en 2eme forme normale lorsque toutes ses colonnes non clés dépendent fonctionnellement de la clé primaire. Dans l'exemple plus haut, la clef primaire étant composite (Numero+Commande) ,des données dépendent du client (Nom, Prenom, Mobile, Bureau) et d'autres  d'une commande (Du). La table n'est donc pas en 2eme forme normale. On doit créer une table pour chaque donnée fonctionnelle : 
++ deuxième forme normale : 
+Une table est en deuxième forme normale lorsque toutes ses colonnes non clés dépendent fonctionnellement de la clé primaire. Dans l'exemple plus haut, la clef primaire étant composite (Numero+Commande) ,des données dépendent du client (Nom, Prenom, Mobile, Bureau) et d'autres  d'une commande (Du). La table n'est donc pas en deuxième forme normale. On doit créer une table pour chaque donnée fonctionnelle : 
 ![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6urPEylLpRYwfKKRQFWsmXF5HOhga.jpg)
-+ 3eme forme normale : une table est en 3eme forme normale lorsque chaque colonne non clé est indépendante fonctionnellement des autres colonnes non clé. La table suivante n'est pas en 3eme forme normale vis à vis des colonnes Civilité et Sexe car il est possible de déduire le sexe de la civilité.
++ troisième forme normale : une table est en troisième forme normale lorsque chaque colonne non clé est indépendante fonctionnellement des autres colonnes non clé. La table suivante n'est pas en troisième forme normale vis à vis des colonnes Civilité et Sexe car il est possible de déduire le sexe de la civilité.
 ![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6urPTNEcJYF6YixDHHYgCH32RytnM.jpg)
 On créera donc une table civilité comme cela : 
 ![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6urPZMvNxd8m5CDPaqm1dlsyrIqdu.jpg)

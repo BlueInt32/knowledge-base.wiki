@@ -46,7 +46,13 @@ Il faut requeter la table sys.indexes avec object_id= object_id('nomtable')
 Utiliser une procédure systeme : 
 EXEC sp_spaceused N'Purchasing.Vendor';
 
-##### Savez-vous ce que signifie l'acronyme A.C.I.D ?
+##### Savez-vous ce que sont les propriétés A.C.I.D ?
+Les propriétés ACID permettent de garantir qu'une transaction informatique est exécutée de façon fiable.
+Atomicité : la transaction est executée completement ou pas du tout.
+Cohérence : le système passe d'un état valide à un autre état valide selon les règles définies.
+Isolation : les transactions effectuées meme de manière simultanée sont indépendantes les unes des autres
+Durabilité : la transaction une fois confirmée est sauvegardée, même en cas de compromission du système.
+
 
 ##### Connaissez-vous les 3 premières formes normales ?
 Les formes normales permettent de garantir qu'un schéma est conforme au modèle relationnel. Elles sont structurées en imbrication, c'est à dire que le respect de la i-ème forme normale implique le respect de toutes les j-èmes où j < i et j > 0 (je n'ai pas précisé cela à chaque définition).

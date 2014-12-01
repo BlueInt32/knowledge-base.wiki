@@ -42,3 +42,7 @@ La conversion doit être explicite (cast) quand il y a potentiellement une perte
 #####Quelle est la différence entre overloading et overriding ?
 
 ##### Que veut dire l'acronyme SOLID ?
+Principes de bonnes pratiques de la POO.
+S : Single Responsability principle. Une classe ne doit avoir qu'une seule raison de changer. Autrement dit, une classe doit effectuer une seule chose. Par exemple, un controlleur mvc ne devrait pas instancier des services.
+O : Open/Close principle. Une classe doit être ouverte à l'extension mais fermée à la modification.
+L : Liskov substitution principle. 

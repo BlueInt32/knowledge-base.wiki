@@ -45,11 +45,11 @@ Il faut requeter la table sys.indexes avec object_id= object_id('nomtable')
 ##### Comment écrit-on un trigger ?
 
 ##### Peut-on faire un delete dans une Function ?
-Etant donné que les fonctions sql ne peuvent pas effectuer de modification de tables, on ne peut pas faire de delete dans une function.
+Etant donné que les fonctions sql ne peuvent pas effectuer de modification de tables, on ne peut pas faire de delete dans une fonction.
 
-Les fonctions sont des valeurs calculées et ne peuvent pas faire de modification permanentes sur l'environnement SQL Server (i.e. no INSERT or UPDATE statements allowed).
+Les fonctions sont des valeurs calculées et ne peuvent pas faire de modification permanentes sur l'environnement SQL Server (c.à.d aucun INSERT ni UPDATE).
 
-A Function can be used inline in SQL Statements if it returns a scalar value or can be joined upon if it returns a result set.
+Une fonction peut etre utilisée en inline si elle retourne une valeur scalaire ou peut être utilisée dans une jointure si elle retourne un ensemble de résultats.
 
 ##### Comment connaitre rapidement le nombre de lignes d'une table ?
 Utiliser une procédure systeme : 

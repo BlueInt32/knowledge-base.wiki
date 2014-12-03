@@ -26,7 +26,11 @@ En changeant le Recovery mode à Bulk_logged, on minimise la création de logs e
 
 
 ##### Qu'est-ce qu'un index ? Un index clusterisé ?
+Un index non cluster est une structure redondante et triée, rattachée à une table en associant à chaque valeur indexée l'adresse (n° de fichier, n° de page, n° de ligne dans la page) de la ligne correspondante dans la table. Souvent, l'index "heap" (par opposition à cluster) est représenté sous forme d'arbre pour un parcours rapide).
 
+Un index cluster est fusionné directement dans la table : en fait la table est directement triée suivant les valeurs d'index. Conséquences : il ne peut y avoir qu'un index cluster par table. Le temps d'insertion est ralongé.
+
+![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6uxXE4Pd9XvnmzwYsmMX7U0gonUTK.jpg)
 
 ##### Corriger la requête suivante 
 `Delete * from TableA where ename = ‘toto’`

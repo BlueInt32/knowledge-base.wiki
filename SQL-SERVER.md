@@ -1,3 +1,7 @@
+
+##### Corriger la requête suivante : `Delete * from TableA where ename = ‘toto’`
+L'étoile est une erreur, car on supprime toute la ligne de toute façon.
+
 #####Différences entre inner join et outer join, éventuellement donner un exemple
 Le join étant une manière de correler deux jeux de données (deux tables en l'occurence), le inner join correspond à l'intersection des deux ensembles par un identificateur donné (souvent l'id). Le outer join correspond à l'union.
 Si un élément se trouve uniquement dans une table A mais pas dans la B, il ne se trouvera pas dans le inner mais bien dans le outer (et aussi dans un left outer join).
@@ -32,10 +36,6 @@ Un index cluster est fusionné directement dans la table : en fait la table est 
 
 ![](http://ft.trillian.im/c2a84595dff2f3996be7ab956b7da2aed2218726/6uxXE4Pd9XvnmzwYsmMX7U0gonUTK.jpg)
 
-##### Corriger la requête suivante 
-`Delete * from TableA where ename = ‘toto’`
-
-L'étoile ne sert à rien, car on supprime toute la ligne de toute façon.
 
 ##### Comment lister les indexes d’une table donnée ?
 Il faut requeter la table sys.indexes avec object_id= object_id('nomtable') 

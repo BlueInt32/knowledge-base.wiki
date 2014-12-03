@@ -10,7 +10,9 @@ Si un élément se trouve uniquement dans une table A mais pas dans la B, il ne 
 
 #####A quoi sert une procédure stockée ? Dans quel contexte peut-on préférer mettre des fonctionnalités dans la bdd plutot que coté objet ? (infrastructure)
 #####Quelles sont les différences entre truncate table et delete from
-#####quels sont les différents types de tables temporaires ? (tables préfixées avec #, @, ...)
+#####Quels sont les différents types de tables temporaires ? (tables préfixées avec #, @, ...)
+[Article très précis sur le sujet](https://www.simple-talk.com/sql/t-sql-programming/temporary-tables-in-sql-server/)
+
 #####(pas posée car j'en ai parlé avant) Qu'est-ce qu'un trigger ?
 
 #####SQL, no lock ? comment il est utlisé dans un select ?

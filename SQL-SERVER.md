@@ -52,10 +52,10 @@ EXEC sp_spaceused N'Purchasing.Vendor';
 
 ##### Savez-vous ce que sont les propriétés A.C.I.D ? [wikipedia](http://fr.wikipedia.org/wiki/Propri%C3%A9t%C3%A9s_ACID)
 Les propriétés ACID permettent de garantir qu'une transaction informatique est exécutée de façon fiable.
-Atomicité : la transaction est executée completement ou pas du tout.
-Cohérence : le système passe d'un état valide à un autre état valide selon les règles définies.
-Isolation : les transactions effectuées meme de manière simultanée sont indépendantes les unes des autres
-Durabilité : la transaction une fois confirmée est sauvegardée, même en cas de compromission du système.
++ Atomicité : la transaction est executée completement ou pas du tout.
++ Cohérence : le système passe d'un état valide à un autre état valide selon les règles définies.
++ Isolation : les transactions effectuées meme de manière simultanée sont indépendantes les unes des autres
++ Durabilité : la transaction une fois confirmée est sauvegardée, même en cas de compromission du système.
 
 
 ##### Connaissez-vous les 3 premières formes normales ?

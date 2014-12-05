@@ -12,3 +12,5 @@ OWIN (Open Web Interface for .NET) est une spécification garantissant le décou
 ##### Qu'est-ce que IOC ? Connaissez-vous au moins 2 frameworks d'ioc en .net ?
 
 ##### Qu'est-ce qu'un SSO ?
+
+##### Connaissez-vous Merise ? 

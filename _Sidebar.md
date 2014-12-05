@@ -20,6 +20,7 @@ FRONT-END
 - [[HTTP]]
 - [[JS/JQUERY]]
 - [[ANGULARJS]]
+- [[ANGULARJS+ASP.NET MVC]]
 - [[HTML 5]]
 - [[CSS]]
 

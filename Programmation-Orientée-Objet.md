@@ -46,3 +46,6 @@ Principes de bonnes pratiques de la POO.
 S : Single Responsability principle. Une classe ne doit avoir qu'une seule raison de changer. Autrement dit, une classe doit effectuer une seule chose. Par exemple, un controlleur mvc ne devrait pas instancier des services.
 O : Open/Close principle. Une classe doit être ouverte à l'extension mais fermée à la modification.
 L : Liskov substitution principle. 
+
+##### Qu'est-ce que la ségrégation d'interface ?
+C'est le I de SOLID. Le respect de ce principe objet garantie qu'une classe ne devrait pas être forcée de dépendre de méthodes qu'elle n'utilise pas. Cela implique en pratique qu'on va éviter de créer une grosse interface "qui fait tout", mais plutôt la séparer en interfaces remplissant chacune un groupe atomique de fonctionnalités. Afin que des objets de natures différentes ne soient pas forcés d'implémenter des fonctionnalités qu'ils ne devraient pas avoir à remplir.

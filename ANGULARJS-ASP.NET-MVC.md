@@ -1,0 +1,2 @@
+##### Quand/si vous avez utilisé AngularJS, comment peut-il cohabiter avec ASP.NET MVC ?
+On peut utiliser les web api pour ne déléguer la gestion de la vue qu'à Angular. On peut envisager également de créer une version bootstrap prédigérée de la home du site, et laisser les mises à jour suivantes se faire via api/angular.

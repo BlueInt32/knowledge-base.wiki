@@ -6,8 +6,12 @@
 ##### Comment définit-on les routes en angularJS ? Comment définit-on des paramètres dans le routing
 ##### C'est quoi l'injection de dépendences ?
 
-##### Peut-on parler de scalabilité avec une application Angular ? Quelle particularité présente le developpement angular vis à vis des traitements chez le client vis à vis des traitements sur le serveur ? 
+##### Peut-on parler de scalabilité avec une application Angular ? Quelle particularité présente le developpement angular vis à vis des traitements chez le client vis à vis des traitements sur le serveur ?
+ 
 En déportant une partie de la logique coté client, on perd la maitrise de la scalabilité, qu'on avait avec les tests de charge serveur.
+
+
+
 ------------------
 AngularJS Style Guide (John Papa)
 

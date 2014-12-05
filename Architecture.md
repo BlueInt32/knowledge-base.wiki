@@ -1,6 +1,6 @@
-##### Qu'est-ce qu'une architecture N-Tiers ? 
-#####  Dessinez-moi l'architecture d'une application typique que vous avez/auriez typiquement développé. Décrivez comment et pourquoi les différentes couches interagissent ? Cela peut-il être amélioré ?
-##### Si un package (dll) contient à la fois des interfaces et leurs implémentations, quel problème cela pose-t-il ?
+##### Qu'est-ce qu'une architecture N-Tiers ? [Trace One]
+#####  Dessinez-moi l'architecture d'une application typique que vous avez/auriez typiquement développé. Décrivez comment et pourquoi les différentes couches interagissent ? Cela peut-il être amélioré ? [Trace One]
+##### Si un package (dll) contient à la fois des interfaces et leurs implémentations, quel problème cela pose-t-il ? [Trace One]
 ##### Que savez-vous de MVVM ?
 ##### Qu'est-ce qu'une architecture orientée service ? (ça a semblé bien d'évoquer le parallèle avec la notion de bonne conception avec utilisations d'interfaces)
 ##### Que signifie l'acronyme REST ? Qu'est-ce que REST ?
@@ -14,3 +14,6 @@ OWIN (Open Web Interface for .NET) est une spécification garantissant le décou
 ##### Qu'est-ce qu'un SSO ?
 
 ##### Connaissez-vous Merise ? 
+
+##### Que veut-dire SAAS ? Qu'est-ce que ça implique ?
+Software as a Service. ~Cela implique que des fonctionnalités rendues publiques sont dédiées non pas à un seul client, mais à plusieurs.

@@ -1,4 +1,6 @@
-##### Qu'est-ce qu'une architecture N-Tiers ?
+##### Qu'est-ce qu'une architecture N-Tiers ? 
+#####  Dessinez-moi l'architecture d'une application typique que vous avez/auriez typiquement développé. Décrivez comment et pourquoi les différentes couches interagissent ? Cela peut-il être amélioré ?
+##### Si un package (dll) contient à la fois des interfaces et leurs implémentations, quel problème cela pose-t-il ?
 ##### Que savez-vous de MVVM ?
 ##### Qu'est-ce qu'une architecture orientée service ? (ça a semblé bien d'évoquer le parallèle avec la notion de bonne conception avec utilisations d'interfaces)
 ##### Que signifie l'acronyme REST ? Qu'est-ce que REST ?

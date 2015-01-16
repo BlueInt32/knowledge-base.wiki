@@ -15,6 +15,16 @@ Une classes générique prend un ou plusieurs paramètres de types qu'elle manip
 
 #####Que signifie le mot default dans du code générique ?
 
+##### Quelle est la différence de base entre type valeur et type référence ?
+Les types sont dits "valeur" lorsqu'ils contiennent la donnée dans leur propre mémoire d'allocation : tous les types numériques, les types bool, char et Date ainsi que les struct sont des types valeur.
+A l'inverse, les types référence ne sont que des pointeurs vers une zone mémoire (heap) contenant les données. les string, tableaux (meme s'ils contiennent des types valeurs), les types définis avec "class", les délégués sont des types référence.
+
+##### Comment peut-on envisager d'utiliser un type valeur n'ayant potentiellement pas de valeur ?
+En utilisant la struct générique Nullable<T> [Voir ici](http://msdn.microsoft.com/en-us/library/ms235245.aspx)
+
+##### Que sont la stack et le heap ?
+
+##### Que signifient boxing et unboxing ?
 
 #####Qu’est-ce qu’un delegate ? A quoi ça peut servir ? Et une lambda expression ?
 C'est un pointeur de fonction. Il peut être typiquement utilisé en tant que handler d'evenement, ou dans le cadre d'utilisation de requetes LINQ pour effectuer facilement des actions sur des collections. Depuis la version 3 de .net on peut utiliser les expressions lambda qui encapsulent les delegates dans une syntaxe particulière. 

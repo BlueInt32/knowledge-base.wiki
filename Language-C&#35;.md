@@ -25,6 +25,11 @@ En utilisant la struct générique Nullable<T> [Voir ici](http://msdn.microsoft.
 ##### Que sont la stack et le heap ?
 
 ##### Que signifient boxing et unboxing ?
+Boxing : c'est le fait de convertir un type valeur en object. La donnée est donc stockée non plus dans la stack mais dans le heap. Cette opération est couteuse en terme de performance.
+`object o = (object)123;`
+
+Unboxing : c'est l'opération inverse. 
+`int i = (int)o;`
 
 #####Qu’est-ce qu’un delegate ? A quoi ça peut servir ? Et une lambda expression ?
 C'est un pointeur de fonction. Il peut être typiquement utilisé en tant que handler d'evenement, ou dans le cadre d'utilisation de requetes LINQ pour effectuer facilement des actions sur des collections. Depuis la version 3 de .net on peut utiliser les expressions lambda qui encapsulent les delegates dans une syntaxe particulière. 

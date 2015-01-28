@@ -67,6 +67,7 @@ Les propriétés ACID permettent de garantir qu'une transaction informatique est
 + Isolation : les transactions effectuées meme de manière simultanée sont indépendantes les unes des autres
 + Durabilité : la transaction une fois confirmée est sauvegardée, même en cas de compromission du système.
 
+##### A quoi sert la fonction sp_help ? sp_helptext ?
 
 ##### Connaissez-vous les 3 premières formes normales ?
 Les formes normales permettent de garantir qu'un schéma est conforme au modèle relationnel. Elles sont structurées en imbrication, c'est à dire que le respect de la i-ème forme normale implique le respect de toutes les j-èmes où j < i et j > 0 (je n'ai pas précisé cela à chaque définition).

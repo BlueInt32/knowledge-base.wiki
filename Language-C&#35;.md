@@ -67,3 +67,5 @@ Utiliser le mot clef new pour redéfinir (et masquer) la méthode de la classe m
 Ce sont des types dont on ne peut modifier les valeurs après leur construction. String est le meilleur exemple de type immutable : une fois créé, on ne peut plus directement changer la valeur, on est obligé de procéder par affectation d'une nouvelle valeur. Par exemple `ToLower()` renvoie une nouvelle instance de string, ne modifie pas l'objet sur lequel il a été appelé. 
 Pour créer un objet immutable on utilise le mot clef readonly et les méthodes doivent systématiquement renvoyer une nouvelle instance.
 On parle souvent d'immutabilité dans le cadre du multithreading, car un type immutable est par essence thread-safe.
+
+##### Qu'est-ce qu'une monade ?

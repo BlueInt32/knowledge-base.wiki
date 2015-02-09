@@ -69,3 +69,6 @@ Pour créer un objet immutable on utilise le mot clef readonly et les méthodes 
 On parle souvent d'immutabilité dans le cadre du multithreading, car un type immutable est par essence thread-safe.
 
 ##### Qu'est-ce qu'une monade ?
+
+##### Comment fonctionne et à quoi peut servir un constructeur statique ? 
+[MSDN](https://msdn.microsoft.com/en-us/library/k9x6w0hc.aspx)

@@ -12,6 +12,8 @@ Le mot clef virtuel signale au compilateur qu'une méthode peut être redéfinie
 ##### A quoi sert une interface ?
 L'interface permet de définir un contrat de fonctionnalités pour les classes qui l'implémentent. On utilise les interfaces pour encapsuler les modules et les rendre interchangeables, un module interagissant avec un autre n'ayant comme référence que l'interface n'a pas besoin de savoir les détails d'implémentations ce qui est sain pour la maintenance et la souplesse des programmes.
 
+##### Quand doit-on préférer développer une interface ou une classe abstraite ?
+
 ##### Qu’elle est la différence entre type valeur et type référence ?
 Le type valeur n'a comme empreinte mémoire que la valeur directe dans la stack, alors que le type référence en a 2 : l'objet lui-meme dans le heap, et sa référence dans la stack.
 La différence se trouve dans la manière dont ils sont gérés par le CLR lors de la copie ou lors du passage en paramètres d'une fonction. Le type valeur est transféré tel quel alors que le type référence est manipulé via sa référence. Cela est important quand on manipule un 

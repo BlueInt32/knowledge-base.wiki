@@ -25,6 +25,9 @@ Le nolock signale au moteur qu'il n'a pas à attendre qu'une eventuelle transact
 
 > Question similaire : différence entre `Select * from tableA` et `Select * from tableB(nolock)` ?
 
+##### Quelle est la différence entre Login, User et Role ?
+[Explications ici](http://blogs.msdn.com/b/lcris/archive/2007/03/23/basic-sql-server-security-concepts-logins-users-and-principals.aspx)
+
 ##### Que retournerait cette requete : select top 1 * from Product order by newid() ?
 Retourne un élément de la table Product au hasard.
 

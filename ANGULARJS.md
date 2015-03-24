@@ -10,7 +10,8 @@
  
 En déportant une partie de la logique coté client, on perd la maitrise de la scalabilité, qu'on avait avec les tests de charge serveur.
 
-
+##### Qu'est-ce qu'une intercepteur ? A quoi est-ce que ça peut servir ?
+[Article sur la question](http://www.webdeveasy.com/interceptors-in-angularjs-and-useful-examples/)
 
 ------------------
 AngularJS Style Guide (John Papa)

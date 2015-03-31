@@ -1,4 +1,4 @@
-#####Que signifient les codes HTTP 404, 301, 302, 500, 200 ? 
+##### Que signifient les codes HTTP 404, 301, 302, 500, 200 ? 
 
 404 : ressource introuvable
 
@@ -14,3 +14,5 @@
 ##### Que fait le header Cache-Control : no-cache ?
 
 ##### Qu'est-ce que JSONP ?
+
+##### A quoi sert la balise <fieldset> ?

@@ -76,3 +76,5 @@ if(typeof sessionStorage!='undefined')
 ```
 
 ##### Qu'est-ce qu'une closure, à quoi ça sert et dans quel contexte peut-on l'utiliser ?
+
+##### A quoi sert 'use strict' ?

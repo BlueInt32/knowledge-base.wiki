@@ -16,3 +16,5 @@
 ##### Qu'est-ce que JSONP ?
 
 ##### A quoi sert la balise fieldset ?
+
+##### Faut-il créer un site responsive ou un site mobile  ?

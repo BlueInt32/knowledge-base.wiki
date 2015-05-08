@@ -17,3 +17,7 @@ OWIN (Open Web Interface for .NET) est une spécification garantissant le décou
 
 ##### Que veut-dire SAAS ? Qu'est-ce que ça implique ?
 Software as a Service. ~Cela implique que des fonctionnalités rendues publiques sont dédiées non pas à un seul client, mais à plusieurs.
+
+##### Qu'est-ce qu'une architecture CQRS ?
+
+##### Qu'est-ce que l'event sourcing ?

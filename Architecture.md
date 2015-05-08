@@ -19,5 +19,7 @@ OWIN (Open Web Interface for .NET) est une spécification garantissant le décou
 Software as a Service. ~Cela implique que des fonctionnalités rendues publiques sont dédiées non pas à un seul client, mais à plusieurs.
 
 ##### Qu'est-ce qu'une architecture CQRS ?
+[Martin Fowler](http://martinfowler.com/bliki/CQRS.html)
 
 ##### Qu'est-ce que l'event sourcing ?
+[Martin Fowler](http://martinfowler.com/eaaDev/EventSourcing.html)

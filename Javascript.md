@@ -84,7 +84,7 @@ if(typeof sessionStorage!='undefined')
 ##### Define a function that takes an array of strings, and returns the most commonly occurring string that array (this question came with an execution time limit)
 
 ##### Use recursion to log a fibonacci sequence of n length.
-Definitional
+
 
 ##### Explain the use cases for, and differences between — bind, apply and call.
 
@@ -93,7 +93,7 @@ Definitional
 ##### What is the event loop?
 
 ##### How does hoisting work in JavaScript?
-Discussion
+
 
 ##### Walk us through the process of creation of an application or website you've built.
 

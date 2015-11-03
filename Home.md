@@ -16,7 +16,8 @@
 
 FRONT-END
 - [[HTTP]]
-- [[JS/JQUERY]]
+- [[JS]]
+- [[JQUERY]]
 - [[ANGULARJS]]
 - [[ANGULARJS+ASP.NET MVC]]
 - [[HTML 5]]

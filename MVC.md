@@ -30,7 +30,7 @@ Note : on définit les templates dans Views/Shared/DisplayTemplates/Person.cshtm
 
 ##### Consider the following route definition:
 
-routes.MapRoute("MyRoute", "{controller}/{action}/{id}/{*catchall}", new { controller = "Home", action = "Index",  id = UrlParameter.Optional }); 
+`routes.MapRoute("MyRoute", "{controller}/{action}/{id}/{*catchall}", new { controller = "Home", action = "Index",  id = UrlParameter.Optional }); `
 
 What is the value for “catchall” for the following input URL:
 * /Customer/List/All/Action/Do
@@ -87,20 +87,19 @@ What is the purpose of the TempData dictionary?
 
 ##### Consider the following code:
 
-bundles.Add(new StyleBundle("~/Content/themes/base/css").Include(
-
-"~/Content/themes/base/jquery.ui.core.css",
-"~/Content/themes/base/jquery.ui.resizable.css",
-"~/Content/themes/base/jquery.ui.selectable.css",
-"~/Content/themes/base/jquery.ui.accordion.css",
-"~/Content/themes/base/jquery.ui.autocomplete.css",
-"~/Content/themes/base/jquery.ui.button.css",
-"~/Content/themes/base/jquery.ui.dialog.css",
-"~/Content/themes/base/jquery.ui.slider.css",
-"~/Content/themes/base/jquery.ui.tabs.css",
-"~/Content/themes/base/jquery.ui.datepicker.css",
-"~/Content/themes/base/jquery.ui.progressbar.css",
-"~/Content/themes/base/jquery.ui.theme.css"));
+`bundles.Add(new StyleBundle("~/Content/themes/base/css").Include(`
+`"~/Content/themes/base/jquery.ui.core.css",`
+`"~/Content/themes/base/jquery.ui.resizable.css",`
+`"~/Content/themes/base/jquery.ui.selectable.css",`
+`"~/Content/themes/base/jquery.ui.accordion.css",`
+`"~/Content/themes/base/jquery.ui.autocomplete.css",`
+`"~/Content/themes/base/jquery.ui.button.css",`
+`"~/Content/themes/base/jquery.ui.dialog.css",`
+`"~/Content/themes/base/jquery.ui.slider.css",`
+`"~/Content/themes/base/jquery.ui.tabs.css",`
+`"~/Content/themes/base/jquery.ui.datepicker.css",`
+`"~/Content/themes/base/jquery.ui.progressbar.css",`
+`"~/Content/themes/base/jquery.ui.theme.css"));`
 
 What is the end result of visiting the “/Content/themes/base/css” URL in a release build?
 * Error page. /Content/themes/base/css is only the name of the bundle.

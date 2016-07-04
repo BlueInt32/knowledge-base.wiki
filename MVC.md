@@ -53,16 +53,16 @@ The default ASP.NET value providers extract values from:
 
 ##### Consider the following Razor view code segment:
 
-...
-@section Body {
-    <div class="view">
-        This is a list of fruit names:
+`...`
+`@section Body {`
+    `<div class="view">`
+        `This is a list of fruit names:`
 
-        @foreach (string name in Model) {
-            <span><b>@name</b></span>
-        }
-    </div>
-}
+        `@foreach (string name in Model) {`
+            `<span><b>@name</b></span>`
+        `}`
+    `</div>`
+`}`
 
 Which of the following statements is true?
 * The @ before the name variable is not necessary.
@@ -73,11 +73,11 @@ Which of the following statements is true?
 
 ##### Consider the following code:
 
-public ActionResult Index()
-{
-         TempData["Name"] = "test";
-         ..
-}
+`public ActionResult Index()`
+`{`
+         `TempData["Name"] = "test";`
+         `..`
+`}`
 
 What is the purpose of the TempData dictionary?
 * It stores data that can be read only by Layout files.
@@ -116,14 +116,14 @@ What is the end result of visiting the “/Content/themes/base/css” URL in a r
 
 ##### Consider the following model class:
 
-public class TestModel
-{ 
-     public Address Address { get; set; } 
-}
-public class Address
-{
-     public string Home { get; set; } 
-}
+`public class TestModel`
+`{ `
+     `public Address Address { get; set; } `
+`}`
+`public class Address`
+`{`
+     `public string Home { get; set; } `
+`}`
 
 Also consider an action that uses a TestModel parameter. How does the MVC 4 default ModelBinder search for the Home property in the value providers?
 * It searches for Home.
@@ -133,9 +133,9 @@ Also consider an action that uses a TestModel parameter. How does the MVC 4 defa
 
 ##### Consider that a Razor view contains the following code:
 
-@{ 
-    Layout = null; 
-} 
+`@{ `
+    `Layout = null; `
+`} `
 
 Which of the following statements is true?
 * The established layout from the controller is overridden and the standard MVC conventions apply.

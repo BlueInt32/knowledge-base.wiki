@@ -32,7 +32,7 @@ Note : on définit les templates dans Views/Shared/DisplayTemplates/Person.cshtm
 
 `routes.MapRoute("MyRoute", "{controller}/{action}/{id}/{*catchall}", new { controller = "Home", action = "Index",  id = UrlParameter.Optional }); `
 
-What is the value for “catchall” for the following input URL:
+##### What is the value for “catchall” for the following input URL:
 * /Customer/List/All/Action/Do
 * ACTION/DO
 * Null
@@ -53,8 +53,7 @@ The default ASP.NET value providers extract values from:
 
 ##### Consider the following Razor view code segment:
 
-`
-    ...
+`...
     @section Body {
         <div class="view">
             This is a list of fruit names:

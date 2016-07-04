@@ -53,16 +53,16 @@ The default ASP.NET value providers extract values from:
 
 ##### Consider the following Razor view code segment:
 
-`...
-@section Body {
-    <div class="view">
-        This is a list of fruit names:
-
-        @foreach (string name in Model) {
-            <span><b>@name</b></span>
-        }
-    </div>
-}`
+`
+    ...
+    @section Body {
+        <div class="view">
+            This is a list of fruit names:
+            @foreach (string name in Model) {
+                <span><b>@name</b></span>
+            }
+        </div>
+    }`
 
 Which of the following statements is true?
 * The @ before the name variable is not necessary.
@@ -73,11 +73,12 @@ Which of the following statements is true?
 
 ##### Consider the following code:
 
-`public ActionResult Index()
-{
+`
+    public ActionResult Index()
+    {
          TempData["Name"] = "test";
          ...
-}
+    }
 
 What is the purpose of the TempData dictionary?
 * It stores data that can be read only by Layout files.
@@ -87,19 +88,21 @@ What is the purpose of the TempData dictionary?
 
 ##### Consider the following code:
 
-`bundles.Add(new StyleBundle("~/Content/themes/base/css").Include(
-"~/Content/themes/base/jquery.ui.core.css",
-"~/Content/themes/base/jquery.ui.resizable.css",
-"~/Content/themes/base/jquery.ui.selectable.css",
-"~/Content/themes/base/jquery.ui.accordion.css",
-"~/Content/themes/base/jquery.ui.autocomplete.css",
-"~/Content/themes/base/jquery.ui.button.css",
-"~/Content/themes/base/jquery.ui.dialog.css",
-"~/Content/themes/base/jquery.ui.slider.css",
-"~/Content/themes/base/jquery.ui.tabs.css",
-"~/Content/themes/base/jquery.ui.datepicker.css",
-"~/Content/themes/base/jquery.ui.progressbar.css",
-"~/Content/themes/base/jquery.ui.theme.css"));`
+`
+    bundles.Add(new StyleBundle("~/Content/themes/base/css").Include(
+    "~/Content/themes/base/jquery.ui.core.css",
+    "~/Content/themes/base/jquery.ui.resizable.css",
+    "~/Content/themes/base/jquery.ui.selectable.css",
+    "~/Content/themes/base/jquery.ui.accordion.css",
+    "~/Content/themes/base/jquery.ui.autocomplete.css",
+    "~/Content/themes/base/jquery.ui.button.css",
+    "~/Content/themes/base/jquery.ui.dialog.css",
+    "~/Content/themes/base/jquery.ui.slider.css",
+    "~/Content/themes/base/jquery.ui.tabs.css",
+    "~/Content/themes/base/jquery.ui.datepicker.css",
+    "~/Content/themes/base/jquery.ui.progressbar.css",
+    "~/Content/themes/base/jquery.ui.theme.css"));
+`
 
 What is the end result of visiting the “/Content/themes/base/css” URL in a release build?
 * Error page. /Content/themes/base/css is only the name of the bundle.
@@ -115,14 +118,16 @@ What is the end result of visiting the “/Content/themes/base/css” URL in a r
 
 ##### Consider the following model class:
 
-`public class TestModel
-{ 
-     public Address Address { get; set; } 
-}
-public class Address
-{
-     public string Home { get; set; } 
-}`
+`
+    public class TestModel
+    { 
+         public Address Address { get; set; } 
+    }
+    public class Address
+    {
+         public string Home { get; set; } 
+    }
+`
 
 Also consider an action that uses a TestModel parameter. How does the MVC 4 default ModelBinder search for the Home property in the value providers?
 * It searches for Home.

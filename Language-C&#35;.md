@@ -71,3 +71,6 @@ On parle souvent d'immutabilité dans le cadre du multithreading, car un type im
 ##### Qu'est-ce qu'une monade ?
 
 ##### Comment fonctionne et à quoi peut servir un constructeur statique ? [constructeurs statiques sur MSDN](https://msdn.microsoft.com/en-us/library/k9x6w0hc.aspx)
+
+##### Quelle est la différence entre Shallow copy et deep copy ? Comment fait on en C# pour chacun des types de copie ?
+http://stackoverflow.com/questions/184710/what-is-the-difference-between-a-deep-copy-and-a-shallow-copy

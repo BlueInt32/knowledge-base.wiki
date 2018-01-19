@@ -1,3 +1,8 @@
+- 10 things every javascript dev should know (2017) 
+https://benmccormick.org/2017/07/19/ten-things-javascript/
+- modern javascript cheatsheet
+https://github.com/mbeaudru/modern-js-cheatsheet
+
 ##### Quelle est la différence entre window.onload et $(document).ready() ?
 L'évènement onload n'est levé que lorsque toutes les resources contenues dans la page (images/scripts/styles/...) ont été chargées.
 Au contraire, jquery utilise des mécanismes specifiques aux navigateurs afin de déterminer le plus tot possible que le DOM est chargé. C'est le premier moment où le javascript peut accéder au DOM en ayant la garantie qu'il a sa forme finale. Cela arrive en général bien avant le onload natif. 

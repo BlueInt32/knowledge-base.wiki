@@ -1,9 +1,11 @@
+[[Home]]
+
 [[Programmation orientée objet]]
 
 [[Architecture]]
 
-[[C&#35; / .NET]]
-- [[Language C&#35;]]
+[[Csharp .NET]]
+- [[Language Csharp]]
 - [[LINQ]]
 
 [[ASP.NET]]
@@ -16,7 +18,6 @@
 FRONT-END
 - [[HTTP]]
 - [[Javascript]]
-- [[JQUERY]]
 - [[ANGULARJS]]
 - [[ANGULARJS+ASP.NET MVC]]
 - [[HTML 5]]

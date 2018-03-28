@@ -4,7 +4,7 @@
 
 [[Architecture]]
 
-[[C&#35; / .NET]]
+[[C&#35;/.NET]]
 - [[Language C&#35;]]
 - [[LINQ]]
 

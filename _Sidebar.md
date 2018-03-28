@@ -5,7 +5,7 @@
 [[Architecture]]
 
 [[Csharp .NET]]
-- [[Language C&#35;]]
+- [[Language Csharp]]
 - [[LINQ]]
 
 [[ASP.NET]]
